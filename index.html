@@ -5,8 +5,8 @@
 
 body{min-height:100vh;position:relative;isolation:isolate;background:#075b91}
 body::before{content:"";position:fixed;inset:0;z-index:-2;pointer-events:none;background:radial-gradient(circle at 82% 13%,rgba(255,250,205,.98) 0 3.2%,rgba(255,239,177,.34) 3.8%,transparent 12%),linear-gradient(180deg,#47b9f0 0%,#83d9f4 29%,#42b6e4 57%,#087eb8 100%)}
-body::after{content:"";position:fixed;z-index:-1;pointer-events:none;left:-18%;right:-18%;bottom:-55px;height:310px;opacity:1;background:radial-gradient(ellipse 270px 82px at 50% 0%,transparent 61%,rgba(213,249,255,.92) 63% 67%,transparent 70%) 0 0/470px 128px repeat-x,radial-gradient(ellipse 340px 105px at 50% 0%,transparent 60%,rgba(31,177,224,.98) 63% 71%,transparent 74%) 115px 38px/570px 150px repeat-x,radial-gradient(ellipse 410px 125px at 50% 0%,transparent 59%,rgba(3,112,180,.98) 63% 73%,transparent 76%) 0 78px/680px 175px repeat-x,linear-gradient(180deg,transparent 0%,rgba(0,91,153,.22) 18%,#05639e 100%);animation:sea-drift 18s linear infinite}
-@keyframes sea-drift{from{background-position:0 0,115px 38px,0 78px,0 0}to{background-position:470px 0,685px 38px,680px 78px,0 0}}
+body::after{content:"";position:fixed;z-index:-1;pointer-events:none;inset:34% -5% -3%;opacity:.96;background:linear-gradient(180deg,rgba(5,112,181,.12),rgba(0,65,132,.55)),url("https://godotshaders.com/wp-content/uploads/2021/01/cover-2.jpg") center 56%/cover no-repeat;filter:saturate(1.35);animation:sea-drift 22s ease-in-out infinite alternate}
+@keyframes sea-drift{from{background-position:center 52%}to{background-position:center 66%}}
 body[data-theme="classic"]{background:#10131b;color:#f2f4fa}
 body[data-theme="classic"]::before,body[data-theme="classic"]::after{display:none}
 body[data-theme="great-sea"]{color:#e8f8ff}
